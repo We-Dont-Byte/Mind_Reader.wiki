@@ -15,7 +15,13 @@ Run the install script
 ###### //TODO: Specific instructions for this platform
 
 #### Windows 10
-###### //TODO: Specific instructions for this platform
+To set up the extension for development
+$ git clone https://github.com/We-Dont-Byte/Mind_Reader.git
+$ cd Mind_Reader
+$ npm install
+
+To open the repository in VSCode
+$ code .
 
 ### Linux
 
