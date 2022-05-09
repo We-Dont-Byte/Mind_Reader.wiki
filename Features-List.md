@@ -11,4 +11,11 @@ Text.ts:
 * getLeadingSpaces
 * selectLeadingWhitespace
 
-//coming back to add the others
+Keybindings:
+
+Edit keybinds -> Ctrl+Shift+/K
+Color Theme   -> Ctrl+K or Ctrl+T
+
+-------------------------------------------
+
+Increase 
