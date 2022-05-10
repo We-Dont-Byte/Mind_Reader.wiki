@@ -1,4 +1,4 @@
-# text.ts:
+``text.ts:
 * fetchNumberOfLeadingSpaces
 * fetchNumberOfSelectedLines
 * fetchLineNumber
