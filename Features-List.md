@@ -1,6 +1,6 @@
 //TODO: List features
 
-Text.ts:
+text.ts:
 * fetchNumberOfLeadingSpaces
 * fetchNumberOfSelectedLines
 * fetchLineNumber
@@ -10,6 +10,10 @@ Text.ts:
 * getIndent
 * getLeadingSpaces
 * selectLeadingWhitespace
+
+lexer.ts:
+* getLeadingSpacesByIndex
+* getLeadingSpacesByArithmetic
 
 Keybindings:
 
