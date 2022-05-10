@@ -1,4 +1,4 @@
-Welcome to the Mind_Reader wiki!
+Welcome to the Mind Reader wiki!
 
 ### Users
 
@@ -10,4 +10,4 @@ For a comprehensive list of features and associated keybindings, check out [Feat
 
 Go to the [Developer Install Guide]() for instructions on setting up your build environment
 
-Go to the [Implementation Manual]() for details on Mind-Reader's implementation
+Go to the [Implementation Manual]() for details on Mind Reader's implementation
